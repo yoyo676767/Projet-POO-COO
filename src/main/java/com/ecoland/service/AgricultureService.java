@@ -70,3 +70,21 @@ ag.ajouterCreance(valeur);
 if (paiementImmediat > 0) {
 ag.enregistrerPaiement(paiementImmediat);
 }
+store.getStockFigues().approvisionner(qteAcceptee);
+return recolte;
+}
+public List<RecolteLivraison> listerRecoltes() {
+return store.getRecoltes();
+}
+public void payerAgriculteur(Agriculteur ag, double montant) {
+if (montant <= 0) {
+throw new IllegalArgumentException("Le montant du paiement doit être supérieur à 0.");
+}
+Payable payable = ag;
+if (montant > payable.getSoldeRestant()) {
+throw new IllegalArgumentException("Le montant dépasse le solde restant à payer ("
++ String.format("%.2f", payable.getSoldeRestant()) + " DT).");
+}
+payable.enregistrerPaiement(montant);
+}
+}
