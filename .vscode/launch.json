@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Lancer ECOCITY",
+            "request": "launch",
+            "mainClass": "com.ecoland.MainApp",
+            "projectName": "ecocity-ecoland"
+        }
+    ]
+}
