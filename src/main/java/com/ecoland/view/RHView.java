@@ -1,4 +1,4 @@
-*
+
 package com.ecoland.view;
 
 import com.ecoland.model.Ouvriere;
